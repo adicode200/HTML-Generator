@@ -19,7 +19,7 @@ connectDB()
 app.use('/api/generations', generationRoutes);
 
 app.get('/test' ,(req , res)=>{
-    res.json({msg:"your server is running well sudhanshu Jha"})
+    res.json({msg:"your server is running well Aditya"})
 } )
 
 app.listen(PORT , ()=>{
