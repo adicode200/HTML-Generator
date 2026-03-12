@@ -1,5 +1,5 @@
 import axios from 'axios';
-const API_URL = 'http://localhost:8080/api/generations';
+const API_URL = import.meta.env.VITE_BACKEND_URI;
 
 export const getGenerations = async () => {
   try {
