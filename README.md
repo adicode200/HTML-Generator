@@ -87,7 +87,7 @@ Follow these instructions to get a local copy up and running.
     # Create a .env file and add your variables (see below)
     touch .env
 
-    # Start the frontend development server
+    # Start the Frontend development server
     npm run dev
     ```
 
